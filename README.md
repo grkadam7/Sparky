@@ -50,7 +50,7 @@ Sparky/
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/NightFury205/Sparky.git
+   git clone https://github.com/grkadam7/Sparky.git
    cd Sparky
    ```
 
@@ -86,5 +86,4 @@ Sparky/
 
 ## 📜 License
 
-This bot is built for personal and educational use.  
-If you plan to host it publicly or contribute, please give credit to the original author.
+Sparky is available under the [MIT License](LICENSE), including for commercial use. Keep the copyright and permission notices in copies or substantial portions of the software. Public credit to NightFury205 is appreciated.
